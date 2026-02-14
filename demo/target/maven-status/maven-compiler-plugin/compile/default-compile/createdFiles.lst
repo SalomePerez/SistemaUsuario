@@ -1,0 +1,5 @@
+com\example\controller\UsuarioController.class
+com\example\DemoApplication.class
+com\example\model\Usuario.class
+com\example\service\UsuarioService.class
+com\example\repository\UsuarioRepository.class
